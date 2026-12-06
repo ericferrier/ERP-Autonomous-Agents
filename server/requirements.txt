@@ -1,0 +1,9 @@
+aiosqlite>=0.20,<1
+chromadb>=1.0,<2
+fastapi>=0.115,<1
+langchain-openai>=1,<2
+langchain>=1.0,<2
+langgraph-checkpoint-sqlite>=3,<4
+langgraph>=1.0,<2
+redis>=5,<7
+uvicorn[standard]>=0.30,<1

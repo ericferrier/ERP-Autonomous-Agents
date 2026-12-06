@@ -155,3 +155,11 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+server/agent/__pycache__/
+server/app/__pycache__/
+server/app/api/__pycache__/
+server/app/db/__pycache__/
+server/app/schemas/__pycache__/
+server/service/__pycache__/
+server/tests/__pycache__/
+.DS_Store
